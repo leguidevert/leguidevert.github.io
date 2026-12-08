@@ -26,11 +26,13 @@ long_line_behaviour=1
 long_line_column=72
 
 [files]
-current_page=3
+current_page=5
 FILE_NAME_0=0;YAML;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fmkdocs.yml;0;4
 FILE_NAME_1=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fmaxcode%2Ftutos%2Ftuto_python.md;0;4
 FILE_NAME_2=1806;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fmaxcode%2Ftutos%2Ftuto_github.md;0;4
-FILE_NAME_3=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fmaxcode%2Ftutos%2F02_systeme.md;0;4
+FILE_NAME_3=1448;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fmaxcode%2Ftutos%2F02_systeme.md;0;4
+FILE_NAME_4=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fmaxcode%2Ftutos%2Ftuto_emoticone.md;0;4
+FILE_NAME_5=15;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2F00_recettes.md;0;4
 
 [prjorg]
 expanded_paths=/home/pierre/projets/leguidevert;

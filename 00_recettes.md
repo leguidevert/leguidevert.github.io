@@ -1,5 +1,5 @@
  
-### **Sel**
+### **Sel** !
 
 Choisir un sel de mer naturel non traité sans ajout de quoi que ce soit. Le gros et la fleur de sel apportent un plus au niveau du goût, n’hésiter pas à l’utiliser. 
 
