@@ -26,9 +26,8 @@ long_line_behaviour=1
 long_line_column=72
 
 [files]
-current_page=1
-FILE_NAME_0=13;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2F00_recettes.md;0;4
-FILE_NAME_1=0;None;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fmaxcode%2Fdotfiles%2Faliases;0;4
+current_page=0
+FILE_NAME_0=166;YAML;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fmkdocs.yml;0;4
 
 [prjorg]
 expanded_paths=/home/pierre/projets/leguidevert;
