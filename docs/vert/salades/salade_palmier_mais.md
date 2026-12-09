@@ -1,9 +1,9 @@
 
 ## Salade de palmier au coeur de mais
-*Recette pour 2 personnes, Janvier 2012, Rennes, Beaulieu, France.*  
+*Recette pour 2 personnes - Rennes 2012*  
 *Temps de préparation: 10 minutes.*
 
-#### Ingrédients
+### Ingrédients
 - 1 boite de mais
 - 1/2 boite de coeur de palmier
 - 1 tomate
@@ -11,6 +11,6 @@
 - sel, poivre, herbe de provence
 - 1 cuillère à soupe d'huile de colza
 
-#### Préparation
+### Préparation
 1. Couper tomate, ananas, coeur de palmier en petit morceau.
 2. Mélanger tous les ingrédients. Servir frais.

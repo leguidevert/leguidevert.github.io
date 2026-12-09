@@ -3,7 +3,7 @@
 *Recette pour 2 personnes, 1 mai 2016, Cayenne, Guyane, France.*  
 *Temps de préparation: 10 minutes. Temps de cuisson: 2 x 3 minutes.*
 
-#### Ingrédients
+### Ingrédients
 - champignons bruns
 - champignons blanc
 - chou chinois
@@ -12,7 +12,7 @@
 - coriande
 - cive ou ciboulette
 
-#### Préparation
+### Préparation
 1. Coupé en morceau et mettre champignons et choux 3 minutes dans l'eau bouillante.
 2. Ajouter le reste encore 3 minuites.
 

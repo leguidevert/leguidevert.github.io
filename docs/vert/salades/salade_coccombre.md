@@ -1,5 +1,5 @@
 ## Salade de concombre
-*Recette pour 1 personnes, 2010, Rennes, Beaulieu, France.*  
+*Recette pour 1 personnes - Rennes 2010.*  
 *Temps de préparation: 10 minutes.*
 
 ### Ingrédients

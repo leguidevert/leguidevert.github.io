@@ -1,6 +1,6 @@
 
 ## Salade de choux blanc
-*Recette pour 1 personnes, mars 2012, Rennes Beaulieu, France.*  
+*Recette pour 1 personnes - Rennes 2012*  
 *Temps de préparation: 10 minutes.*
 
 ### Ingrédients

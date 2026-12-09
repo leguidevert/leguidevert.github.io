@@ -1,9 +1,9 @@
 
 ## Salade de coeur d'artichaud
-*Recette pour 1 ou 2 personnes, 2009, Rennes, Beaulieu, France.*  
+*Recette pour 1 ou 2 personnes - Rennes 2009*  
 *Temps de préparation: 10 minutes.*
 
-#### Ingrédients
+### Ingrédients
 - 1/2 boite de coeur d'artichaud (120 grammes)
 - 1 boite de mais
 - 1 tomate
@@ -11,6 +11,6 @@
 - Herbes de provence, sel, piment en poudre
 - 1 cuillère à soupe de jus de citron (préssé ou en petite boutielle)
 
-#### Préparation
+### Préparation
 1. Coupé les coeurs d'artichaud en fine lamelle, la tomate en très petit dès.
 2. Ajouter huile d'olive, herbes de provence, sel, piment en poudre.

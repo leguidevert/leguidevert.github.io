@@ -3,7 +3,7 @@
 *Recette pour 4 personnes, juillet 2012, Rennes, Beaulieu, France.*  
 *Temps de préparation: 15 minutes. Temps de cuisson: 45 minutes.*
 
-#### Ingrédients
+### Ingrédients
 - 1/4 de chou blanc
 - 2 pommes de terre
 - 2 carottes
@@ -13,7 +13,7 @@
 - 1 oignon
 - Sel de Guérande, poivre, herbes de Provence
 
-#### Préparation
+### Préparation
 1. Coupé en julienne tous les ingrédients, ajouterles épices, couvrir généreusement d'eau.
 2. Faire bouillir 45 minutes à feux doux.
 

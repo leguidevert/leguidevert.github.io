@@ -1,6 +1,7 @@
 ## Salade de lentilles simple
-*Recette pour 2 personnes, juin 2012, Rennes Beaulieu, France.*  
-*Temps de préparation: 5 minutes. Temps de cuisson: 25 minutes.*
+*Recette pour 2 personnes - Rennes 2012.*  
+*Temps de préparation: 5 minutes.*   
+* Temps de cuisson: 25 minutes.*
 
 ### Ingrédients
 - 1 verre de lentilles vertes du Puy
@@ -17,4 +18,5 @@
 2. Mélanger tous les ingrédients. Mettre au frigidaire quelque heures.
 3. Servir dans une assiètte, assaisoner avec le jus de citron.
 
-*Vous pouvez aussi la conserver une ou deux semaines en la salade dans un bocal en verre de 800 grammes. Normalement ca tiens tout juste.*
+### *Note*
+Vous pouvez aussi la conserver dans un bocal, une ou deux semaines et même plus, au frigidaire. 

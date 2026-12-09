@@ -1,11 +1,9 @@
-## Riz épicé aux pois chiches {#riz-épicé-aux-pois-chiches}
+## Riz épicé aux pois chiches
+*Recette pour 6 personnes - Rennes 2010.*  
+*Temps de préparation: 45 minutes.*  
+*Temps de cuisson:  45 minutes.*
 
-Portions : 6  
-Temps de préparation : 45 mins  
-Temps de cuisson : 45 mins
-
-Ingredients
-
+### Ingredients
 * 2 à 3 c.à soupe d'huile d'olive  
 * 270 g de riz basmati  
 * 2 c.à café de graines de cumin  
@@ -18,8 +16,7 @@ Ingredients
 * 1 c. à soupe de coriandre ciselée  
 * poivre noir du moulin
 
-Prépartion
-
+### Prépartion
 1. versez 1 c. à soupe d'huile d'olive dans une casserole et chauffez à feu vif.  
 2. versez le riz basmati et ¼ de c. à café de sel et remuez.  
 3. versez doucement 530 ml d'eau bouillante, baissez le feu, couvrez et laissez cuire pendant 15 min.  

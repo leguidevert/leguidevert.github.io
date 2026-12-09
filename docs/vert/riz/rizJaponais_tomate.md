@@ -1,7 +1,8 @@
 
 ## Riz japonais à la tomate
-*Recette pour 1 personnes, 2005, Ile de France, Antony, France.*  
+*Recette pour 1 personnes Antony 2005*  
 *Temps de préparation: 15 minutes.*
+*Temps de cuisson:  10 minutes.*
 
 #### Ingrédients
 - 1 tomate
@@ -11,4 +12,3 @@
 
 #### Préparation
 1. Servir le riz chaud dans une assiette séparé de la tomate froide assainonée coupée en petit morceau.
-

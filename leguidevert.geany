@@ -26,27 +26,12 @@ long_line_behaviour=1
 long_line_column=72
 
 [files]
-current_page=16
-FILE_NAME_0=55;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Finfusions%2Fmenthe_citron.md;0;4
-FILE_NAME_1=319;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Flentilles%2Fharira_marocaine.md;0;4
-FILE_NAME_2=322;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Flentilles%2FlentillesBoite_piment.md;0;4
-FILE_NAME_3=20;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Flentilles%2FlentillesCorail_laitCoco.md;0;4
-FILE_NAME_4=369;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Flentilles%2Flentilles_chouxFrisés.md;0;4
-FILE_NAME_5=353;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Fpattes%2Flumache_artichausd_tomatesSéchées.md;0;4
-FILE_NAME_6=398;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Fpattes%2FnouillesChinoises_haricotsMungo.md;0;4
-FILE_NAME_7=27;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Fpattes%2Fpenne_artichaux.md;0;4
-FILE_NAME_8=138;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Fpattes%2Fpennes_sauceTomate_olives_câpres.md;0;4
-FILE_NAME_9=545;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Fpattes%2Fpâtes_olives.md;0;4
-FILE_NAME_10=575;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Fpattes%2Fpâtes_sauceTomate.md;0;4
-FILE_NAME_11=75;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Fpois%20cassés%2FpoidsCassés_chouFrisé.md;0;4
-FILE_NAME_12=139;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Fpois%20cassés%2FpoisCassés_curry.md;0;4
-FILE_NAME_13=114;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Fpois%20cassés%2FpoisChiches_sauce_riz.md;0;4
-FILE_NAME_14=807;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Fpois%20chiches%2FcurryAubergine_poisChiches.md;0;4
-FILE_NAME_15=381;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Fpomme%20de%20terre%2Fpurée_pommesDeTerre_fourchette.md;0;4
-FILE_NAME_16=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Friz%2F3riz_olives.md;0;4
+current_page=1
+FILE_NAME_0=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Fsauces%2Fsauce_tomate_olives_câpres.md;0;4
+FILE_NAME_1=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Fsoupes%2Fbouillon_légumes_maison.md;0;4
 
 [prjorg]
-expanded_paths=/home/pierre/projets/leguidevert/docs/vert/pomme de terre;/home/pierre/projets/leguidevert/docs/vert/riz;
+expanded_paths=/home/pierre/projets/leguidevert/docs/vert/soupes;
 source_patterns=*.c;*.C;*.cpp;*.cxx;*.c++;*.cc;*.m;
 header_patterns=*.h;*.H;*.hpp;*.hxx;*.h++;*.hh;
 ignored_dirs_patterns=.*;CVS;

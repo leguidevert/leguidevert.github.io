@@ -1,9 +1,10 @@
 
 ## Salade de lentilles du Puy à l'oignon
-*Recette pour 1 ou 2 personnes (ou 4 personnes), Janvier 2012, Rennes, Beaulieu, France.*  
-*Temps de préparation: 15 minutes. Temps de cuisson: 30 minutes.*
+*Recette pour 2 ou 3 personnes - Rennes 2012.*  
+*Temps de préparation: 15 minutes.*
+*Temps de cuisson: 30 minutes.*
 
-#### Ingrédients
+### Ingrédients
 - 2 verres de lentilles du Puy
 - 1/2 carottes
 - 1/4 de poirreau
@@ -18,9 +19,12 @@
 - 8 cuillères à soupe de jus de citron
 - 4 cuillères à soupe de vinaigre balsamique
 
-#### Préparation
+### Préparation
 1. Faire cuire les lentilles dans 2,5 fois leur volumes d'eau. Ajouter les légumes coupés en petit morceau (sauf oignon, citron, huile, vinaigre). Laisser cuire 30 minutes.
 2. Mettre au frigidaire.
 3. Haché l'oignon cru, ajouter l'huile de noix, le citron et le vinaigre à la salade de lentilles froide dans l'assiette.
 
-*Idéal à mettre dans un bocal de 800 grammes bien fermés pour une conservation d'une à deux semaines. On peut servir la salade avec du pain complet.*
+### *Note*
+Idéal à mettre dans un bocal de 800 grammes bien fermés pour une conservation d'une à deux semaines ou plus au frigidraire.
+
+On peut servir la salade avec du pain complet. Ca se marie à la  perfection.

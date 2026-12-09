@@ -10,5 +10,5 @@
 * 1 cas d'huile d'olives
 
 ### Préparation
-Éplucher les pommes de terre et les couper en petit morceaux, couvrir d'eau et laisser cuire 25 minutes.
-Écraser dans l'assiette les pommes de terre à la fourchette, avec 2 ou 3 cuillères à soupe de jus de cuisson plus l'huile d'olives le sel et le poivre.
+1. Éplucher les pommes de terre et les couper en petit morceaux, couvrir d'eau et laisser cuire 25 minutes.
+2. Écraser dans l'assiette les pommes de terre à la fourchette, avec 2 ou 3 cuillères à soupe de jus de cuisson plus l'huile d'olives le sel et le poivre.
