@@ -1,7 +1,7 @@
-### Bouillon de légumes au choux blanc
-
-*Recette pour 4 personnes, juillet 2012, Rennes, Beaulieu, France.*  
-*Temps de préparation: 15 minutes. Temps de cuisson: 45 minutes.*
+# Bouillon de légumes au choux blanc
+*Recette pour 4 personnes - Rennes 2012.*  
+*Temps de préparation: 15 minutes.*  
+*Temps de cuisson: 45 minutes.*
 
 ### Ingrédients
 - 1/4 de chou blanc
@@ -17,5 +17,7 @@
 1. Coupé en julienne tous les ingrédients, ajouterles épices, couvrir généreusement d'eau.
 2. Faire bouillir 45 minutes à feux doux.
 
-*Le bouillon est exellent, doux, fort et sucré en même temps. C'est une bonne soupe consistante qui fait le repas et remplit bien le ventre.*  
-*Un melon en dessert fais bien l'affaire car raffraichissant.*
+### *Note*
+Le bouillon est exellent, doux, fort et sucré en même temps. C'est une bonne soupe consistante qui fait le repas et remplit bien le ventre.*
+
+Un melon en dessert fais bien l'affaire car raffraichissant.

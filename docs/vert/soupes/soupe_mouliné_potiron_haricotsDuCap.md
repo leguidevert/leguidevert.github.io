@@ -1,6 +1,7 @@
 ## Mouliné de potiron, haricots du Cap
-*Recette pour 2 personnes, 20 Octobre 2011, Rennes, Beaulieu, France.*  
-*Temps de préparation: 10 minutes. Temps de cuisson: 25 minutes.*
+*Recette pour 2 personnes - Rennes 2011.*  
+*Temps de préparation: 10 minutes.*   
+*Temps de cuisson: 25 minutes.*
 
 ### Ingrédients
 - Potiron
@@ -18,4 +19,7 @@
 2. Enlevez les haricots du Cap, mouliner finement.
 3. Remettre les haricot, refaire cuire doucement. Servir.
 
-*Pour cette recette j'avais ajouter le jus de cuisson des haricots du Cap que j'avais fait la semaine d'avant. C'est une soupe très fine, un vrai régal. Peut être peut-on ajouter un filet de citron dans l'assiette.*
+### *Note*
+Pour cette recette j'avais ajouter le jus de cuisson des haricots du Cap que j'avais fait la semaine d'avant.
+
+C'est une soupe très fine, un vrai régal. Peut être peut-on ajouter un filet de citron dans l'assiette.

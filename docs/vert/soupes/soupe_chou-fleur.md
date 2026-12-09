@@ -1,9 +1,10 @@
 
-## **Soupe de chou-fleur**
+## *oupe de chou-fleur
+*Recette pour 4 personnes Cayenne 2012.*  
+*Temps de prépartion: 10 minutes.*  
+* Temps de cuisson: 30 minutes*
 
-*Recette pour 4 personnes, décembre 2012, Cayenne, Guyane, France. Faite par Dominique.*  
-*Temps de prépartion: 10 minutes. Temps de cuisson: 30 minutes*
-
+### Ingrédients
 * ¼ de choux fleurs  
 * 4 pommes de terre moyenne  
 * Une poignée de flageolet en boite  
@@ -11,5 +12,6 @@
 * 2 cuillères à soupe d’huile d’olives  
 * Un soupcon de graines de coriande et de curcuma (optionel)
 
-Coupé le tout en petit morceau, faire bouillir 30 minutes.  
-Soupe trés simple, bonne et trés consistante.
+### Préparation
+1. Coupé le tout en petit morceau, faire bouillir 30 minutes.  
+2. Soupe trés simple, bonne et trés consistante.

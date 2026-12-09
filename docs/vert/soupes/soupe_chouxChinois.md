@@ -1,6 +1,7 @@
 ## Soupe aux choux chinois
-*Recette pour 2 personnes, 18 novembre 2011, Rennes, Beaulieu, France.*  
-*Temps de préparation: 10 minutes. Temps de cuisson: 20 minutes.*
+*Recette pour 2 personnes Rennes 2011.*  
+*Temps de préparation: 10 minutes.*  
+*Temps de cuisson: 20 minutes.*
 
 ### Ingrédients
 - 5 chamignons de Paris

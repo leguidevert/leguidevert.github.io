@@ -1,6 +1,7 @@
 ## Soupe aux choux frisés et concentré de tomate
-*Recette pour 1 ou 2 personnes, mars 2011, Rennes Beaulieu, France.*  
-*Temps de préparation: 15 minutes. Temps de cuisson: 30 minutes.*
+*Recette pour 1 ou 2 personnes - Rennes 2011.*  
+*Temps de préparation: 15 minutes.*  
+*Temps de cuisson: 30 minutes.*
 
 ### Ingrédients
 - 1/4 de chou frisé
@@ -21,5 +22,9 @@
 1. Mettre tout les ingrédients coupés en julienne dans un bon volume d'eau.
 2. Faire cuire 30 minutes.
 
-*Cette exellente soupe rappel la soupe de couscous. C'est une trés bonne surprise et une très bonne soupe d'hivers. On peut y mettre les légumes que l'on veut. au final j'y ai ajouter de l'eau et une boite de poids chiches.*
+### *Note*
+
+Cette exellente soupe rappel la soupe de couscous. C'est une trés bonne surprise et une très bonne soupe d'hivers.
+
+On peut y mettre les légumes que l'on veut. au final j'y ai ajouter de l'eau et une boite de poids chiches.
 

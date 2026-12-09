@@ -26,12 +26,23 @@ long_line_behaviour=1
 long_line_column=72
 
 [files]
-current_page=1
+current_page=12
 FILE_NAME_0=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Fsauces%2Fsauce_tomate_olives_câpres.md;0;4
-FILE_NAME_1=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Fsoupes%2Fbouillon_légumes_maison.md;0;4
+FILE_NAME_1=396;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Fsoupes%2Fbouillon_légumes_maison.md;0;4
+FILE_NAME_2=327;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Fsoupes%2Fsoupe_bettrave_simple.md;0;4
+FILE_NAME_3=545;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Fsoupes%2Fsoupe_chinoise_simple.md;0;4
+FILE_NAME_4=489;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Fsoupes%2Fsoupe_chou-fleur.md;0;4
+FILE_NAME_5=637;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Fsoupes%2Fsoupe_chouxChinois.md;0;4
+FILE_NAME_6=673;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Fsoupes%2Fsoupe_chouxFrisés_tomate.md;0;4
+FILE_NAME_7=432;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Fsoupes%2Fsoupe_couscous.md;0;4
+FILE_NAME_8=671;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Fsoupes%2Fsoupe_légumes_choux_blanc.md;0;4
+FILE_NAME_9=616;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Fsoupes%2Fsoupe_légumineuse_varié_mouliné.md;0;4
+FILE_NAME_10=145;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Fsoupes%2Fsoupe_marchéDeCayenne.md;0;4
+FILE_NAME_11=761;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Fsoupes%2Fsoupe_mouliné_potiron_haricotsDuCap.md;0;4
+FILE_NAME_12=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Findex.md;0;4
 
 [prjorg]
-expanded_paths=/home/pierre/projets/leguidevert/docs/vert/soupes;
+expanded_paths=/home/pierre/projets/leguidevert/docs;
 source_patterns=*.c;*.C;*.cpp;*.cxx;*.c++;*.cc;*.m;
 header_patterns=*.h;*.H;*.hpp;*.hxx;*.h++;*.hh;
 ignored_dirs_patterns=.*;CVS;
