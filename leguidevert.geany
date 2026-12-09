@@ -40,9 +40,12 @@ FILE_NAME_9=616;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert
 FILE_NAME_10=145;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Fsoupes%2Fsoupe_marchéDeCayenne.md;0;4
 FILE_NAME_11=761;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Fvert%2Fsoupes%2Fsoupe_mouliné_potiron_haricotsDuCap.md;0;4
 FILE_NAME_12=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2Findex.md;0;4
+FILE_NAME_13=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fnotes%2F01_manifeste.md;0;4
+FILE_NAME_14=0;None;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fnotes%2F02_à%20propos;0;4
+FILE_NAME_15=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fnotes%2F03_notes.md;0;4
 
 [prjorg]
-expanded_paths=/home/pierre/projets/leguidevert/docs;
+expanded_paths=/home/pierre/projets/leguidevert/docs/vert;/home/pierre/projets/leguidevert/notes;
 source_patterns=*.c;*.C;*.cpp;*.cxx;*.c++;*.cc;*.m;
 header_patterns=*.h;*.H;*.hpp;*.hxx;*.h++;*.hh;
 ignored_dirs_patterns=.*;CVS;
