@@ -1,6 +1,7 @@
 ## Harira marocaine
-*Recette pour 2 personnes, 2009, Rennes, Beaulieu, France.*  
-*Temps de préparation: 10 minutes. Temps de cuisson: 30 minutes.*
+*Recette pour 2 personnes - Rennes 2009*  
+*Temps de préparation: 10 minutes.*  
+*Temps de cuisson: 30 minutes.*
 
 ### Ingrédients
 - Lentilles

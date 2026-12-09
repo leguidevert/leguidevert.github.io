@@ -1,28 +1,28 @@
 
 ## Pois chiches en sauce servi avec du riz
+*Recette pour 6 personnes - Rennes 2010*  
+*Temps de préparation : 30 minutes*   
+*Temps de cuisson : 45 minutes*
 
-Ingrédients pour 6 personnes
+### Ingrédients
 
-Pour les pois chiches :
+**Pour les pois chiches :**    
+* 400 grammes de pois chiches  
+* 3 oignons  
+* 2 à 3 cs d'huile d'olive  
+* 1 à 2 cs de concentré de tomate  
+* poivre noir  
+* paprika  
+* sel  
+* persil frisé haché
 
-• 400 grammes de pois chiches  
-• 3 oignons  
-• 2 à 3 cs d'huile d'olive  
-• 1 à 2 cs de concentré de tomate  
-• poivre noir  
-• paprika  
-• sel  
-• persil frisé haché
+**Pour le riz :**  
+* 2 verres de riz caroline  
+* 4 verres d'eau chaude  
+* 1 cc de mirador  
+* 2 cc de sel
 
-Pour le riz :
-
-• 2 verres de riz caroline  
-• 4 verres d'eau chaude  
-• 1 cc de mirador  
-• 2 cc de sel
-
-Préparation
-
+### Préparation
 1. Préparer les pois chiches la veille en les mettant dans un récipient avec suffisamment d'eau et 10 grammes de bicarbonate de sodium  
 2. Le lendemain, verser l'eau des pois chiches et les rincer à l'eau froide  
 3. Remplir une marmite d'eau (dépassant juste la quantité de pois chiches) et les pois chiches et faire bouillir le tout à feu moyen jusqu'à ce que la texture des pois chiches deviennent moins dures  
@@ -37,4 +37,5 @@ Préparation
 12. Rajouter l'eau et laisser cuire à feu doux  
 13. Servir le riz accompagné de pois chiches. 
 
+### *Note*
 En général, on renverse son bol de pois chiches sur le riz pour manger le tout ensemble
