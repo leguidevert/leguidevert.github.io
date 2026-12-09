@@ -1,5 +1,5 @@
  
-### **Sel** !
+### **Sel**
 
 Choisir un sel de mer naturel non traité sans ajout de quoi que ce soit. Le gros et la fleur de sel apportent un plus au niveau du goût, n’hésiter pas à l’utiliser. 
 
@@ -8,7 +8,7 @@ Choisir un sel de mer naturel non traité sans ajout de quoi que ce soit. Le gro
 
 ## **Temps de cuisson des céréales** {#temps-de-cuisson-des-céréales}
 
-### **Epautre** {#epautre}
+### **Epautre**
 
 L’épautre (ou blé des Gaulois) C’est une céréale ancienne doté de qualités nutritionnelles exceptionnelles. Vanter par la grande mystique Hildegarde de Bingen, l’épautre se cuisine et s’utilise comme le riz.  
 Avec son goût prononcé il se mari à la perfection avec légumes et salades froides ainsi qu’avec le vin rouge.
@@ -16,7 +16,7 @@ Avec son goût prononcé il se mari à la perfection avec légumes et salades fr
 * Concassé d’êpautre: 1 volume pour 2 volumes d’eau durant 20 minutes  
 * Riz dêpautre: 1 volume pour 2 volumes d’eau durant 20 minutes
 
-### **Pâtes** {#pâtes}
+### **Pâtes**
 
 Choisir des pâtes complètes. Elles sont meilleures au goût et se marient mieux avec les sauces aux légumes. Les pâtes alimentaires se distinguent surtout par leur forme, plutôt que par leur composition. Chacune est souvent associée à une préparation en particulier.
 
@@ -25,7 +25,7 @@ Choisir des pâtes complètes. Elles sont meilleures au goût et se marient mieu
 * Les pâtes courtes avec des sauces épaisses et fortes (sauce tomate au piments ou une sauce câpres et olives anchois).  
 * La sauce des pâtes colorées doit rappeler la saveur de l’aliment qui colore la pâte car celui-ci leur donne également du goût.
 
-### **Orge** {#orge}
+### **Orge**
 
 C’est la plus ancienne céréale cultivée. Elle était consommée sous forme de galette ou de bouillie. On la cuisine aujourd’hui comme de l’épautre ou du blé dur. Elle est considéré comme bonne pour la digestion. A titre personnel je trouve son goût trop neutre et c’est une céréale longue à cuire que je pratique rarement.  
 
@@ -35,7 +35,7 @@ C’est la plus ancienne céréale cultivée. Elle était consommée sous forme 
 
 L'orge mondé peut-être considéré comme une céréale complète à priviligier sur l’orge mondé qui est raffiné. Il peut être utilisé en salades composées, avec des légumes, ou ajouté dans les potages. 
 
-### **Riz** {#riz}
+### **Riz**
 
 Le riz se cuisine facilement et accompagne tout type de plat (salade, légumes, soupe, etc...). Il en existe de nombreuses variétés au goût et vertues trés différents. 
 
@@ -48,7 +48,7 @@ Le riz se cuisine facilement et accompagne tout type de plat (salade, légumes, 
 * riz rouge complet,  excellent avec les légumes grâce à son goût prononcé et son croquant: 1 volume pour 2,5 volumes d’eau durant 20 minutes  
 * riz sauvage, fort en goût et croquant. En fait le riz sauvage est une pseudo-céréale. il est souvent vendu en mélange avec le riz de Carmargue: 1 volume pour 2 volumes d’eau durant 10 minutes
 
-### **Semoule de blé dur** {#semoule-de-blé-dur}
+### **Semoule de blé dur**
 
 Je l’employée pour les salades de céréales avec des cruditées et dans les potages pour épaissir et faire de mes soupes des plats complets.  
 Attention à ne pas utiliser de boulghour ou de “couscous” qui sont des céréales raffinés, précuites et débarassés de la plus part des vertues naturelles du blé. Privilégiér absolument la semoule de blé complet bio, c’est la meilleure et la seule à prendre.
@@ -57,9 +57,9 @@ Attention à ne pas utiliser de boulghour ou de “couscous” qui sont des cér
 
 On utilise la semoule fine de blé dur pour faire les gateaux ou les bouilles.
 
-## **Temps de cuisson des pseudo-céréales** {#temps-de-cuisson-des-pseudo-céréales}
+## **Temps de cuisson des pseudo-céréales**
 
-### **Quinoa** {#quinoa}
+### **Quinoa**
 
 Considéré comme une pseudo-céréale il fait parti de la famille de la betterave et des épinards. Digeste, sans [gluten](http://fr.wikipedia.org/wiki/Gluten), pauvre en [lipides](http://fr.wikipedia.org/wiki/Lipide) il est riche en fer. Il se cuisine et s’utilise comme le riz blanc.
 
@@ -68,7 +68,7 @@ Considéré comme une pseudo-céréale il fait parti de la famille de la bettera
 
 Le choisir bio de préférence. Il se marie merveilleusement bien avec les soupes et les salades froides.
 
-### **Sarrasin** {#sarrasin}
+### **Sarrasin** 
 
 Originaire de Sibérie il est dépourvu de gluten et riche en fibres et antioxydants. On le trouve facilement en farine pour en faire bouillies et gallettes mais aussi sous forme de grain que l’on cuisine comme le riz blanc.
 
@@ -76,9 +76,9 @@ Originaire de Sibérie il est dépourvu de gluten et riche en fibres et antioxyd
 * grain de sarrasin grillé: 1 volume pour 2 volumes d’eau durant 10 minutes  
 * farine de sarrasin: 1 volume pour 4 volumes d’eau et/ou lait durant 20 minutes
 
-## **Temps de cuisson des légumineuses** {#temps-de-cuisson-des-légumineuses}
+## **Temps de cuisson des légumineuses**
 
-### **Haricots et fèves** {#haricots-et-fèves}
+### **Haricots et fèves**
 
 Cuisson classique: en moyenne on cuit les haricots dans 2.5 fois leur volumes d’eau froide à couvert durant 30 à 90 minutes selon les variétés.
 
@@ -87,7 +87,7 @@ Cuisson classique: en moyenne on cuit les haricots dans 2.5 fois leur volumes d�
 * Haricots rouges: 1 volume pour 2,5 volumes d’eau durant 60 à 90 minutes.   
 * Fèves égyptienne: 1 volume pour 3 volumes d’eau durant 120 minutes.
 
-### **Lentilles** {#lentilles}
+### **Lentilles**
 
 Cuisson classique: en moyenne on cuit les lentilles dans 2.5 fois leur volumes d’eau froide à couvert durant 20/25 minutes.
 
@@ -100,7 +100,7 @@ Cuisson classique: en moyenne on cuit les lentilles dans 2.5 fois leur volumes d
 
 \* Les lentilles corail et rouges ont été dépelliculées. Elles sont bonnes au goût et se marient bien avec la cuisine indienne mais leurs vertues médicinales sont moindres. En gros c’est comme du pain blanc par rapport à du pain complet.
 
-### **Pois cassés** {#pois-cassés}
+### **Pois cassés**
 
 Je parle ici des pois secs (verts) qui se cuisine et se marient à merveille avec les soupes et que si fait en purée (la fameuse puréee de pois). Il existe des pois cassés jaunes et sans doutes bien d’autres encore mais je nai trouvé que des verts en magasin. 
 
@@ -110,17 +110,17 @@ Je parle ici des pois secs (verts) qui se cuisine et se marient à merveille ave
 
 Selon la consistance et la prépartion que l’on fait faire cuire plus ou moins longtemps.
 
-### **Pois chiches** {#pois-chiches}
+### **Pois chiches**
 
 Cuisson classique: en moyenne on cuit les pois chiches dans 2.5 fois leur volumes d’eau froide à couvert durant 50/60 minutes.
 
 * Pois chiches verts: 1 volume pour 2,5 volumes d’eau durant 60 minutes. 
 
-## **Mélange de base** {#mélange-de-base}
+## **Mélange de base**
 
 Légumes pour couscous: navets, carottes, courgette, pois chiches, poivrons rouges et verts, céleri.
 
-## **Fruit** {#fruit}
+## **Fruit** 
 
 La palette des fruits à disposition est assez large, et tout comme les céréales et les légumineuses, on peut en changer tous les jours. On gagne à choisir ses fruits en fonction de la saison, du menu, de leur légèreté, de la couleur, etc... 
 
@@ -136,7 +136,7 @@ Quelques exemples :
 
 Les fruits contiennent beaucoup de sucre et malheureusement, comme tout type d’aliments, il faut en user avec mesure. Voici une mesure par repas qui semble raisonnable : 2 ou 3 pommes, 1 ou 2 bananes, 3 ou 4 kiwis, etc...
 
-## **Curry végétaux** {#curry-végétaux}
+## **Curry végétaux**
 
 Le curry est un mélange d'épices et d'herbes contenant souvent plus ou moins de piment. On trouve souvent du curry en pâtes, mais nous parlerons seulement ici des curry végétariens, les autres sont souvent des produits transformés plein de sels, de matières grasses, etc...  
 
@@ -157,9 +157,9 @@ Evidement c’est une affaire de goût, on peut faire varier les doses et la for
 
 J’adore les currys thaïlandais : curry rouge, curry vert (piment, lait de coco, coriandre, ail), curry jaune (ces sauces peuvent être à la fois des soupes et des sauces). Mais je limite un peu car le lait de coco est assez gras.
 
-## **Utilisation du micro-ondes** {#utilisation-du-micro-ondes}
+## **Utilisation du micro-ondes** 
 
-## **Technique et utilisation des bocaux en verre de 800g** {#technique-et-utilisation-des-bocaux-en-verre-de-800g}
+## **Technique et utilisation des bocaux en verre de 800g** 
 
 ### **Introduction** {#introduction}
 
@@ -172,7 +172,7 @@ Les bénéfices de la conservation des aliments avec des bocaux en verre sont im
 
 N’utiliser que des bocaux en verre avec couvercle vissant en fer de 800 grammes pour conserver vos plats. Je récupère par exemple des bocaux de 800 grammes ou plus de compote de pommes, ratatouille ou autre que j’achète en supermarché.
 
-### **Avantages** {#avantages}
+### **Avantages** 
 
 Les avantages des bocaux en verre de 800 grammes sont multiples:
 
@@ -187,14 +187,14 @@ Les avantages des bocaux en verre de 800 grammes sont multiples:
 * est gratuit et beau  
 * est plus hygiénique que les boîtes en plastique (car fait à base de pétrole)
 
-### **Pour les plats froids** {#pour-les-plats-froids}
+### **Pour les plats froids**
 
 Remplir à ras bord pour laisser le moins de place à l’air qui oxyde entre autre les aliments. Conserver une semaine au frigidaire.
 
 * persils frais: en le mettant au frais dans un bocal vous le garderez près de 15 jours au lieu de 2 ou 3 jours  
 * chou blanc: en le coupant et en le remplissant à ras bord du bocal vous developperez sa fermentation et vous aurez un produit avec plus de vitamine C \! c’est tout simplement le principe de la chouroute. Vous pouvez conserver le bocal au moins 3 semaines.
 
-### **Pour les plats chaud** {#pour-les-plats-chaud}
+### **Pour les plats chaud**
 
 Principe: aprés cuisson mettez immédiatement le contenu dans le bocal et remplir jusqu’à ras bord. Vissez bien. Laissez refroidir puis mettre au fridigaire. Conserver une ou deux semaines.
 

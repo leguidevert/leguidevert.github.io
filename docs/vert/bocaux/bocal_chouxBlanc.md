@@ -1,6 +1,6 @@
 
 ## Choux blanc en bocal
-*Recette pour 2 personnes, mai 2012, Rennes Beaulieu, France.*  
+*Recette pour 2 personnes - Rennes 2012.*  
 *Temps de préparation: 5 minutes.*
 
 ### Ingrédients

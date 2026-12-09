@@ -1,6 +1,8 @@
 ## Salade exotic à l'ananas, coeur de palmier
-*Recette pour 3 personnes, 2011, Rennes, Beaulieu, France.*  
-*Temps de préparation: 10 minutes. Temps de cuisson: 10 minutes.*
+
+*Recette pour 3 personnes - Rennes 2011.*  
+*Temps de préparation: 10 minutes.*  
+*Temps de cuisson: 10 minutes.*
 
 #### Ingrédients
 - 1 boite de crevette
