@@ -2,6 +2,8 @@
 
 *La cuisine simple, économique et bonne pour la santé.*
 
+**Apprendre une fois, cuisiner toute sa vie.**
+
 Bienvenue dans un carnet de recettes pour bien manger sans passer des heures en cuisine.
 
 **Peu d'ingrédients, peu de matériel, peu de temps : une cuisine variée, riche en végétaux et favorable à une alimentation équilibrée.**
