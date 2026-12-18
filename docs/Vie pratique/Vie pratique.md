@@ -15,6 +15,6 @@ Dans l'esprit du Guide Vert, cette démarche rejoint deux philosophies bien conn
 
 - **Le *wu wei*** : le principe de non-agir taoïste, qui consiste simplement à trouver ce qui fonctionne pour nous si naturellement, que l'on ne force jamais pour le faire, au point de dire que l'on n'agit pas, puisque tout devient si fluide qu'il n'y a plus de résistance. C'est aussi, bien sûr, l'art de créer les conditions pour que cela arrive.
 
-La vie pratique, ici, n'est pas un catalogue ni une course à l'optimisation. C'est quelques pistes, des briques posées, des habitudes et des découvertes.
+La rubrique Vie pratique n'est pas un catalogue, mais juste quelques pistes, des habitudes et des découvertes.
 
-Chacun sa méthode, sa voie, son tao ; ici, je parle de la mienne, sans tabou ni dogme.
+Ici, je parle des miennes, sans tabou ni dogme. Un simple partage d'expérience.
