@@ -2,7 +2,7 @@
 
 *La cuisine simple, économique et bonne pour la santé.*
 
-**Apprendre une fois, utililiser toute sa vie.**
+**Apprendre une fois, utiliser toute sa vie.**
 
 Bienvenue dans un carnet de recettes pour bien manger sans passer des heures en cuisine.
 
