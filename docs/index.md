@@ -18,4 +18,4 @@ Ce carnet est avant tout une invitation à explorer et à cuisiner plus de vég�
 
 On pioche une idée, on garde ce qui marche, on laisse le reste, et on se fait du bien sans se prendre la tête.
 
-Bonne balade !
+Bonne ballade !
