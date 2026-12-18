@@ -1,4 +1,3 @@
-
 # 🌿 Le Livre Vert
 *La cuisine végétale, simple et sans complications.*
 
@@ -25,3 +24,22 @@ Certaines sont si simples qu'on se demande pourquoi on n'y avait pas pensé plus
 **Piochez une idée, adaptez-la à vos envies et faites-vous plaisir.**
 
 Bonne découverte !
+
+<p style="font-size: 0.85em; opacity: 0.7; margin-top: 2rem;">
+  👁️ Visites totales : <span id="gc-total">...</span>
+</p>
+
+<script>
+  (function() {
+    fetch('https://astro64.goatcounter.com/counter/TOTAL.json')
+      .then(function(r) { return r.json(); })
+      .then(function(data) {
+        var el = document.getElementById('gc-total');
+        if (el && data.count) el.textContent = data.count;
+      })
+      .catch(function() {
+        var el = document.getElementById('gc-total');
+        if (el) el.parentElement.style.display = 'none';
+      });
+  })();
+</script>
