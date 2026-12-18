@@ -30,7 +30,8 @@ Alors si tu as encore cette petite boule au ventre à l’idée de refaire ton C
 Dans l'esprit de ce site, Europass incarne ce point d'équilibre rare où le *yo no bi* japonais - la beauté qui naît de l'usage juste, sans ornement gratuit - rejoint le *wu wei* taoïste : non pas l'inaction, mais l'absence de force artificielle. En cessant de lutter contre la mise en page et l'urgence, l'outil travaille en silence ; la clarté s'impose d'elle-même, et le document devient une archive vivante plutôt qu'un effort répété.
 
 ### Cas pratique (environ une journée répartie sur deux jours)
-https://europass.europa.eu/fr/create-your-europass-cv
+
+Europass : [https://europass.europa.eu/fr/create-your-europass-cv](https://europass.europa.eu/fr/create-your-europass-cv)
 
 - **Création du compte et prise en main :** 1 h 15 (15 min pour le compte, 1 h pour apprivoiser la logique du site).
 - **Structure de base :** 30 min pour poser les grandes rubriques (diplômes, langues, etc).
