@@ -27,13 +27,14 @@ long_line_behaviour=1
 long_line_column=72
 
 [files]
-current_page=-1
+current_page=0
+FILE_NAME_0=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2FRecette%20au%20quotidien%2Fspagetti_carbonara.md;0;4
 
 [VTE]
 last_dir=/home/pierre
 
 [prjorg]
-expanded_paths=/home/pierre/projets/leguidevert/docs/Recette au quotidien;/home/pierre/projets/leguidevert/docs/Vie pratique;/home/pierre/projets/leguidevert/notes;
+expanded_paths=/home/pierre/projets/leguidevert/docs/Recette au quotidien;/home/pierre/projets/leguidevert/notes;
 source_patterns=*.c;*.C;*.cpp;*.cxx;*.c++;*.cc;*.m;
 header_patterns=*.h;*.H;*.hpp;*.hxx;*.h++;*.hh;
 ignored_dirs_patterns=.*;CVS;
