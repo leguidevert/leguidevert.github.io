@@ -1,6 +1,6 @@
 # Salade de tomate mozarella
 
-*Recette pour 2 personnes, 1991, Paris, Maine, France.*   
+*Recette pour 2 personnes, 1991, Paris.*   
 *Temps de prépartion: 5 minutes.*
 
 * 1 boule de mozarella  

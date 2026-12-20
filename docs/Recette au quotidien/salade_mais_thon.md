@@ -1,6 +1,6 @@
 # Salade de mais au thon
 
-*Recette pour 1 ou 2 personnes, 2010, Paris, Avenue du Maine, France.*   
+*Recette pour 1 ou 2 personnes, 2010, Paris.*   
 *Temps de prépartion: 10 minutes.*
 
 * 1 oignon  

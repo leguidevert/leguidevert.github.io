@@ -1,6 +1,6 @@
 # Potée auvergnate maison
 
-*Recette pour 1 ou 2 personnes, 2010, Rennes, Beaulieu, France.*   
+*Recette pour 1 ou 2 personnes, 2010, Rennes.*   
 *Temps de prépartion: 15 minutes. Temps de cuisson: 30 minutes.*
 
 * ¼ de chou frisé  

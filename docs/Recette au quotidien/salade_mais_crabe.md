@@ -1,6 +1,6 @@
 # Salade de mais au miette de crabe
 
-*Recette pour 1 ou 2 personnes, 2009, Rennes, Beaulieu, France.*   
+*Recette pour 1 ou 2 personnes, 2009, Rennes.*   
 *Temps de prépartion: 10 minutes.*
 
 * 1 oignon  

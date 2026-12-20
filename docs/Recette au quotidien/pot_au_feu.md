@@ -1,6 +1,6 @@
 # Pot au feu
 
-*Recette pour 1 ou 2 personnes, 1992, Paris , Avenue du Maine, France.*   
+*Recette pour 1 ou 2 personnes, 1992, Paris.*   
 *Temps de prépartion: 15 minutes. Temps de cuisson: 40 minutes.*
 
 * 3 carottes  

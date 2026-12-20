@@ -1,8 +1,8 @@
 
-## Salade aux pommes, noix et comté {#salade-aux-pommes,-noix-et-comté}
+# Salade aux pommes, noix et comté
 
-*Recette pour deux personnes, 2014, France, Guyanne, Cayenne.*  
-*Temps de préparation : 10 minutes.*
+_Recette pour deux personnes, 2014, Cayenne._  
+_Temps de préparation : 10 minutes._
 
 * 1 salade  
 * 2 pommes  

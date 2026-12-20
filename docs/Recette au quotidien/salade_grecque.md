@@ -1,6 +1,6 @@
 # Salade grecque
 
-*Recette pour 1 ou 2 personnes, 1995, Paris, Avenue du Maine, France.*   
+*Recette pour 1 ou 2 personnes, 1995, Paris.*   
 *Temps de prépartion: 15 minutes.*
 
 * 1 poivron  

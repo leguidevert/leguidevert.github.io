@@ -1,5 +1,8 @@
 ## Poulet haricots verts et semoule
 
+_Recette pour deux personnes, 2026, Cayenne._  
+_Temps de préparation : 10 minutes._
+
 ### Ingrédients
 - 2 ou 3 pilons de poulets
 - haricots verts congelé, frais ou en boite

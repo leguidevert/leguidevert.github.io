@@ -1,6 +1,6 @@
 # Marmite de lentilles aux carottes et lard fumés
 
-*Recette pour 2 personnes, 2009, Rennes, Beaulieu, France.*   
+*Recette pour 2 personnes, 2009, Rennes.*   
 *Temps de prépartion: 10 minutes. Temps de cuisson: 30 minutes.*
 
 * 1 verre de lentilles  

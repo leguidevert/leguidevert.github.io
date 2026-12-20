@@ -1,7 +1,7 @@
 
-### **Salade de pommes de terre et hareng fumès** {#salade-de-pommes-de-terre-et-hareng-fumès}
+# Salade de pommes de terre et hareng fumès
 
-*Recette pour 1 ou 2 personnes, 2010, Rennes, Beaulieu, France.*   
+*Recette pour 1 ou 2 personnes, 2010, Rennes.*   
 *Temps de prépartion: 15 minutes. Temps de cuisson: 25 minutes.*
 
 * 3 ou 4 pommes de terre  

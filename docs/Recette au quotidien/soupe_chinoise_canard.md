@@ -1,6 +1,6 @@
 # Soupe chinoise au canard
 
-*Recette pour 2 personnes, Novembre 2011, Rennes, Beaulieu, France.*   
+*Recette pour 2 personnes, 2011, Rennes.*   
 *Temps de prépartion: 10 minutes. Temps de cuisson: 20 minutes.*
 
 * 1 morceau de canard  

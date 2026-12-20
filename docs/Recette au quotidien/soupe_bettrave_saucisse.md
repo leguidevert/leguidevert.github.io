@@ -1,6 +1,6 @@
 # Soupe de bettrave à la saucisse
 
-*Recette pour 1 ou 2 personnes, Janvier 2012, Rennes, Beaulieu, France.*   
+*Recette pour 1 ou 2 personnes, 2012, Rennes.*   
 *Temps de prépartion: 15 minutes. Temps de cuisson: 30 minutes.*
 
 * 1 petite bettrave  
