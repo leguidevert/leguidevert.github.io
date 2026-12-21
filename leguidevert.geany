@@ -27,18 +27,16 @@ long_line_behaviour=1
 long_line_column=72
 
 [files]
-current_page=4
-FILE_NAME_0=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2FMéthode%2FQuinoa.md;0;4
-FILE_NAME_1=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2FMéthode%2FOrge.md;0;4
-FILE_NAME_2=9149;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2FMéthode%2FLe%20super%20micro-ondes.md;0;4
-FILE_NAME_3=3977;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2FMéthode%2FLes%20bocaux.md;0;4
-FILE_NAME_4=8086;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2FMéthode%2FCour%20de%20coeur%20sur%20les%20piments.md;0;4
+current_page=2
+FILE_NAME_0=894;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2FÀ%20propos%2FLe%20manifeste.md;0;4
+FILE_NAME_1=9490;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2FÀ%20propos%2FLes%205%20principes.md;0;4
+FILE_NAME_2=4183;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2FÀ%20propos%2FHommage%20aux%20artistes.md;0;4
 
 [VTE]
 last_dir=/home/pierre
 
 [prjorg]
-expanded_paths=/home/pierre/projets/leguidevert/docs/Méthode;
+expanded_paths=/home/pierre/projets/leguidevert/docs/À propos;
 source_patterns=*.c;*.C;*.cpp;*.cxx;*.c++;*.cc;*.m;
 header_patterns=*.h;*.H;*.hpp;*.hxx;*.h++;*.hh;
 ignored_dirs_patterns=.*;CVS;
