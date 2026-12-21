@@ -14,6 +14,7 @@ Et pourtant, que de merveilles !
 
 Je le dis en toute sincérité : **aucun restaurant, même étoilé, ne m'a jamais procuré autant de plaisir que certains de leurs repas.**
 
+
 ## 🌿 Le bonheur des repas improvisés
 
 Ces amies avaient un talent extraordinaire pour transformer les occasions les plus ordinaires en moments inoubliables.
@@ -31,6 +32,7 @@ Elles cuisinaient en discutant, en riant, en échangeant avec les personnes pré
 La cuisine faisait naturellement partie du plaisir d'être ensemble.
 
 Et ce qui m'émerveillait le plus, c'était leur incroyable spontanéité.
+
 
 ## 🥕 L'art de cuisiner sans recette
 
@@ -56,6 +58,7 @@ Et tout cela en discutant et en riant avec vous !
 
 **Leur cuisine était vivante, généreuse et pleine de surprises.**
 
+
 ## ✨ De l'or dans les mains
 
 Mais elles avaient aussi un autre point commun, peut-être encore plus remarquable.
@@ -79,6 +82,7 @@ C'est un véritable trésor.
 Un savoir-faire qui s'acquiert au fil des années, des expériences, des découvertes et du plaisir de cuisiner.
 
 Et qui mérite tellement d'être admiré et transmis.
+
 
 ## 💚 À tous les talents qui s'ignorent
 

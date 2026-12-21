@@ -118,7 +118,6 @@ C'est tout le sens de la devise du Guide Vert :
 
 ### Apprendre une fois, utiliser toute sa vie.
 
----
 
 ## 🏡 Au-delà de la cuisine : une vie quotidienne plus simple et plus sereine
 
@@ -162,7 +161,6 @@ Mais lorsqu'elle est répétée quotidiennement, elle peut apporter des bénéfi
 
 C'est ce qui rend les bonnes habitudes si intéressantes.
 
----
 
 ## 🌱 Une philosophie ouverte à tous
 
