@@ -28,9 +28,9 @@ long_line_column=72
 
 [files]
 current_page=2
-FILE_NAME_0=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2FMéthode%2FLes%20sels.md;0;4
-FILE_NAME_1=1803;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2FMéthode%2FOrge.md;0;4
-FILE_NAME_2=2934;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2FMéthode%2FLes%20indispensables%20lentilles.md;0;4
+FILE_NAME_0=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2FMéthode%2FQuinoa.md;0;4
+FILE_NAME_1=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2FMéthode%2FOrge.md;0;4
+FILE_NAME_2=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2FMéthode%2FLe%20micro-ondes.md;0;4
 
 [VTE]
 last_dir=/home/pierre
