@@ -35,7 +35,7 @@ FILE_NAME_1=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2
 last_dir=/home/pierre
 
 [prjorg]
-expanded_paths=/home/pierre/projets/leguidevert;
+expanded_paths=/home/pierre/projets/leguidevert/docs/À propos;
 source_patterns=*.c;*.C;*.cpp;*.cxx;*.c++;*.cc;*.m;
 header_patterns=*.h;*.H;*.hpp;*.hxx;*.h++;*.hh;
 ignored_dirs_patterns=.*;CVS;
