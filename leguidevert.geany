@@ -28,13 +28,14 @@ long_line_column=72
 
 [files]
 current_page=0
-FILE_NAME_0=452;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2FRecette%20au%20quotidien%2FharicotsBancs_tomate_oeufs.md;0;4
+FILE_NAME_0=641;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2FRecettes%20végétales%2FLégumineuses%2Fflageolets_champignons.md;0;4
+FILE_NAME_1=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2FRecettes%20végétales%2FLégumineuses%2FharicotsBancs_tomate_champignons.md;0;4
 
 [VTE]
 last_dir=/home/pierre
 
 [prjorg]
-expanded_paths=/home/pierre/projets/leguidevert/docs/Recette au quotidien;
+expanded_paths=/home/pierre/projets/leguidevert/docs/Recettes végétales/Légumineuses;
 source_patterns=*.c;*.C;*.cpp;*.cxx;*.c++;*.cc;*.m;
 header_patterns=*.h;*.H;*.hpp;*.hxx;*.h++;*.hh;
 ignored_dirs_patterns=.*;CVS;

@@ -17,3 +17,6 @@
 1. Haché oignon, champignons et tomate.
 2. Faire dorer quelques minutes dans une petite casserole.
 3. Ajouter les flageolets. Laisser mijoter en remuant 10 minutes.
+
+### Notes
+En pratique, cette recette focntinne aussi avec les haricots blas, mais les flageolets peuvent être légèrement plus doux à digérer (et parfois un poil plus riches en fibres selon les lots), ce qui en fait une alternative très agréable en conservant les mêmes apports de base.
