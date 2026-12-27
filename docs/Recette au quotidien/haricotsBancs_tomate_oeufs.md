@@ -6,14 +6,14 @@
 
 ### Ingrédients
 - 1 grosse boîte de haricots blancs
-- 1 grosse tomate coupée en petits morceaux
-- 1 gros piment fort
+- 1 grosse tomate
+- 1 poivron ou un gros piment végétal (ou fort)
 - Ail, herbes de Provence
 - 1 cuillère à soupe d'huile d'olive
 - 3 ou 6 œufs selon la consistance souhaitée
 
 ### Préparation
-1. Tout mettre à mijoter doucement, sauf les œufs.
+1. Tout couper en petits morceaux et mettre à mijoter doucement, sauf les œufs.
 2. Ajouter les œufs par-dessus à la fin. Faire cuire à feu doux le temps qu'ils cuisent comme vous aimez.
 3. Vous pouvez ensuite mélanger ou non selon votre convenance.
 
