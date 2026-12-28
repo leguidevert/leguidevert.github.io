@@ -28,8 +28,7 @@ long_line_column=72
 
 [files]
 current_page=0
-FILE_NAME_0=641;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2FRecettes%20végétales%2FLégumineuses%2Fflageolets_champignons.md;0;4
-FILE_NAME_1=0;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fleguidevert%2Fdocs%2FRecettes%20végétales%2FLégumineuses%2FharicotsBancs_tomate_champignons.md;0;4
+FILE_NAME_0=0;None;0;EUTF-8;1;1;1;%2Ftmp%2Fgis_TIXE13;0;4
 
 [VTE]
 last_dir=/home/pierre
